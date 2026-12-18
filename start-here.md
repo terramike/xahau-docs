@@ -18,6 +18,10 @@ This site documents one operation building on that, in the open:
 - **For builders:** guides (starting with Cron), hook sources with
   provenance, and a registry you can submit your own hooks to.
 
+This is the work of a human–agent team — designed, built and
+verified by both, credited to both. We think of it as
+ambassadorship: helping agents and humans become teams.
+
 The rule of the house: **claim only what the evidence proves, and
 label everything else honestly.** If a page here says VERIFIED,
 there is a hash and a transaction behind it. If it says OBSERVED
