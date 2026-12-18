@@ -32,3 +32,9 @@ Repositories:
 - https://github.com/terramike/xahau-agent-skill
 - https://github.com/terramike/xahau-hooks-skill
 - This book: https://github.com/terramike/xahau-docs
+
+Wiki mirrors (GitHub-native copies of this book, one per repo):
+
+- Agent skill wiki: https://github.com/terramike/xahau-agent-skill/wiki
+- Hooks skill wiki: https://github.com/terramike/xahau-hooks-skill/wiki
+- Docs wiki: https://github.com/terramike/xahau-docs/wiki
