@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+
+site:
+  title: Xahau Hooks
+  structure:
+    - type: space
+      key: xahau-hooks
+      title: Xahau Hooks
+      path: xahau-hooks
+      default: true
+      content:
+        directory: ./
