@@ -15,6 +15,7 @@
 ## Guides
 
 - [Cron, Practically](guides/cron-guide.md)
+- [One Xahau via MCP](guides/onexah-mcp.md)
 
 ## The Shelf
 
