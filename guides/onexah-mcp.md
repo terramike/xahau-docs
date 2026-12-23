@@ -42,8 +42,9 @@ notional per side, funding settles through the pool, and there is
 no insurance fund — the pool is the backstop.
 
 Liquidation is **permissionless**: anyone can liquidate an
-underwater position, and **the liquidator earns 5.0% of the
-position's margin**; the rest goes to the LP pool and the DAO.
+underwater position, and the liquidator earns **up to 5.0% of
+margin (sometimes zero — see ONEXAH.md)**; the rest goes to the
+LP pool and the DAO.
 Lending positions under a 1.0 health factor are liquidatable for
 the pool's bonus. `onexah_liquidatable_positions` is the board;
 `onexah_liquidate` is the draft.
